@@ -47,7 +47,7 @@ defaults.pcm.card 0
 It should be changed to say:
 
 ```
-defaults.pcm.card 2
+defaults.pcm.card 1
 ```
 
 # Install Packages
