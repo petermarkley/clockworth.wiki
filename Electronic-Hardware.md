@@ -5,7 +5,7 @@
 * [Assembly](#assembly)
 * [Housing](#housing)
 
-# Functioning Parts
+# Parts
 
 For all brand-new parts, plan on a budget of at least $160.
 
@@ -31,7 +31,7 @@ The way to fix the clumsiness of the hands would be to gear it down, which unfor
 
 Until then, I think the clumsiness of the hands adds something to the charm and makes it more subtly apparent that it's a cool robot. After all, you can still tell time from it with plenty of precision for an art project.
 
-# Tools Needed
+# Tools
 
 * Wire-cutters.
 * Soldering iron with solder.
@@ -55,11 +55,3 @@ Next, choose which motor you want to use as the hour hand and minute hand. The w
 | Minute     | Ground         | Black  |                9 | Ground   |
 | Minute     | Feedback       | Yellow |               11 | GPIO 17  |
 | Minute     | Control Signal | White  |               13 | GPIO 27  |
-
-# Housing
-
-This part is the least prescriptive, and most aesthetically significant. Find a working clock that suits your taste, with room inside for the robotic parts.
-
-The fully assembled functioning parts will need a depth of 60mm (2.36 inches), and a width/height of 20cm x 20cm (8"x8").
-
-That's very thick, I know. 😢 The mechanics of the servo motors are the most unyielding requirement.
