@@ -215,7 +215,7 @@ cd build/
 make
 ```
 
-At this point, you should be able to run `./face home print` and watch the servo motors orient themselves to their origin point.
+At this point, you should be able to run `sudo ./face home print` and watch the servo motors orient themselves to their origin point.
 
 Go ahead and put a notch or score mark at the top so that you can attach the hands in the proper positions later.
 
