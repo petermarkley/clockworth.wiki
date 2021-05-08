@@ -321,7 +321,7 @@ Enter the following line:
 This will create a log file in your home directory. To prevent it from growing indefinitely, you can add another line, describing a job to truncate the log file:
 
 ```
-* * * * * /usr/bin/tail -n 1024 /home/pi/.clockworth.log > /home/pi/.clockworth.log~ && mv /home/pi/.clockworth.log~ /home/pi/.clockworth.log
+* * * * * /usr/bin/sleep 50 ; /usr/bin/tail -n 1024 /home/pi/.clockworth.log > /home/pi/.clockworth.log~ && mv /home/pi/.clockworth.log~ /home/pi/.clockworth.log
 ```
 
 **Note:** Make sure that everything is in full paths, instead of relative. The cron job environment is different from the command line environment, so ambiguity can create problems.
