@@ -338,7 +338,7 @@ More verbose output can be achieved by leaving the `-v` flag but omitting the `-
 
 # Read-Only Root
 
-Once you're done with everything else, and you're 100% sure that it's working, I highly recommend that you follow [this guide](https://blockdev.io/mini-guide-read-only-raspberry-pi-without-nfs/) to make your Raspberry Pi boot in read-only mode. This will help prevent wear on the Micro SD card, or file system corruption from accidental outages. It can also protect against any accidental changes to the software configuration.
+Once you're done with everything else, and you're 100% sure that it's working as expected (even after rebooting), I highly recommend that you follow [this guide](https://blockdev.io/mini-guide-read-only-raspberry-pi-without-nfs/) to make your Raspberry Pi boot in read-only mode. This will help prevent wear on the Micro SD card, or file system corruption from accidental outages. It can also protect against any accidental changes to the software configuration.
 
 **Note:** If you have a significantly different version of Raspbian or Raspberry Pi OS, _**proceed with caution!**_ You may need to find and use a more recent guide that's written for your version of the operating system!
 
