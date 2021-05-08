@@ -1,9 +1,8 @@
 # Contents
 
-* [Functioning Parts](#functioning-parts)
-* [Tools Needed](#tools-needed)
+* [Parts](#parts)
+* [Tools](#tools)
 * [Assembly](#assembly)
-* [Housing](#housing)
 
 # Parts
 
