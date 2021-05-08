@@ -54,14 +54,14 @@ defaults.pcm.card 2
 
 You will need to install the following using `apt-get`:
 * `php`
-* [`libasound2-plugin-equal`]
+* `libasound2-plugin-equal`
 * `pigpio`
 * `ntp`
 
 Combined into one command:
 
 ```
-sudo apt-get install php pigpio ntp
+sudo apt-get install php libasound2-plugin-equal pigpio ntp
 ```
 
 # Custom Installations
