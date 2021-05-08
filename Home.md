@@ -1,1 +1,13 @@
-Welcome to the clockworth wiki!
+# Introduction
+
+Clockworth is a robotics project, which means that it sits at the juncture of both hardware and software.
+
+# Building Your Own Robotic Clock
+
+Follow these instructions in order:
+1. [Hardware Assembly](Hardware)
+2. [Software Configuration](Software)
+
+# Enjoy!
+
+That's it! Find a nice place to put your new robotic clock, and enjoy the embiance. 😎
