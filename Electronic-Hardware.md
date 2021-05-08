@@ -46,11 +46,11 @@ Next, choose which motor you want to use as the hour hand and minute hand. The w
 
 | Clock Hand | Wire           | Color  | Physical Pin No. | Name     |
 | ---------- | -------------- | ------ | ----------------:| -------- |
-| Hour       | Power          | Red    |                2 | 5V Power |
-| Hour       | Ground         | Black  |               14 | Ground   |
-| Hour       | Feedback       | Yellow |               16 | GPIO 23  |
-| Hour       | Control Signal | White  |               18 | GPIO 24  |
-| Minute     | Power          | Red    |                4 | 5V Power |
-| Minute     | Ground         | Black  |                9 | Ground   |
-| Minute     | Feedback       | Yellow |               11 | GPIO 17  |
-| Minute     | Control Signal | White  |               13 | GPIO 27  |
+| Hour       | Power          | Red    |                4 | 5V Power |
+| Hour       | Ground         | Black  |                9 | Ground   |
+| Hour       | Feedback       | Yellow |               11 | GPIO 17  |
+| Hour       | Control Signal | White  |               13 | GPIO 27  |
+| Minute     | Power          | Red    |                2 | 5V Power |
+| Minute     | Ground         | Black  |               14 | Ground   |
+| Minute     | Feedback       | Yellow |               16 | GPIO 23  |
+| Minute     | Control Signal | White  |               18 | GPIO 24  |
