@@ -30,7 +30,7 @@ In the "Interfaces" tab, consider also enabling SSH, for remote login in case ma
 
 # Sound
 
-Make sure your USB audio interface is connected. Right-click the speaker icon on the menu bar and choose the USB device from the list.
+Make sure your USB audio interface is connected. Right-click the speaker icon in the menu bar, and under "Autio Outputs" choose your USB device from the list.
 
 # Install Packages
 
@@ -75,7 +75,7 @@ Extract and install.
 ```
 sudo tar -C /usr/local -xzf go1.10.linux-armv6l.tar.gz
 sudo ln -s /usr/local/go/bin/go /usr/bin/go
-mkdir /root/gocode
+sudo mkdir /root/gocode
 ```
 
 ## Git-LFS
