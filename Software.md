@@ -254,6 +254,12 @@ From `/home/pi/Music/clockworth`, go into the `system` directory:
 cd system/
 ```
 
+Copy this config file to your home directory:
+
+```
+cp -p ./asoundrc ~/.asoundrc
+```
+
 Install both `systemd` services:
 
 ```
