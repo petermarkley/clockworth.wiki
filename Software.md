@@ -164,7 +164,7 @@ cd ~/Music/
 git clone https://github.com/petermarkley/clockworth.git
 ```
 
-**Note:** Because Clockworth uses Git-LFS, in this case downloading as a ZIP file [will *not* work](https://github.com/git-lfs/git-lfs/issues/1648#issuecomment-260395890). This will result in [pointer files](https://github.com/git-lfs/git-lfs/blob/master/docs/spec.md) instead of real ones.
+**Note:** Because Clockworth uses Git-LFS, downloading as a ZIP file [will *not* work](https://github.com/git-lfs/git-lfs/issues/1648#issuecomment-260395890). This will result in [pointer files](https://github.com/git-lfs/git-lfs/blob/master/docs/spec.md) instead of real ones.
 
 If the download worked properly, you should see larger file sizes in the `sounds/drafts/` and `art/` directories:
 
