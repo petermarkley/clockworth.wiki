@@ -260,6 +260,14 @@ Copy this config file to your home directory:
 cp -p ./asoundrc ~/.asoundrc
 ```
 
+Alternatively, if you want to adjust the EQ of the sound output, install `libasound2-plugin-equal` and use the other config file:
+
+```
+sudo apt-get install libasound2-plugin-equal
+alsamixer #adjust to taste
+cp -p ./asoundrc_equal ~/.asoundrc
+```
+
 Install both `systemd` services:
 
 ```
