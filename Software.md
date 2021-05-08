@@ -136,14 +136,6 @@ Download:
 git clone https://github.com/petermarkley/sunwait.git
 ```
 
-This may prompt you for a Github username/password. If you have trouble, you can always download as a ZIP file instead. The only downside is that you can't later pull updates using Git:
-
-```
-wget https://github.com/petermarkley/sunwait/archive/refs/heads/master.zip
-unzip master.zip
-mv sunwait-master sunwait
-```
-
 Compile:
 
 ```
