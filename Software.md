@@ -133,7 +133,7 @@ cd ~/bin/
 Download:
 
 ```
-git clone https://github.com/petermarkley/subwait.git
+git clone https://github.com/petermarkley/sunwait.git
 ```
 
 This may prompt you for a Github username/password. If you have trouble, you can always download as a ZIP file instead. The only downside is that you can't later pull updates using Git:
