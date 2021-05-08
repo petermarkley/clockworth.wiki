@@ -32,6 +32,24 @@ In the "Interfaces" tab, consider also enabling SSH, for remote login in case ma
 
 Make sure your USB audio interface is connected. Right-click the speaker icon in the menu bar, and under "Autio Outputs" choose your USB device from the list.
 
+For `systemd` processes, you will also need to edit a system file using `vi` or `nano`:
+
+```
+sudo vi /usr/share/alsa/alsa.conf
+```
+
+Change this line:
+
+```
+defaults.pcm.card 0
+```
+
+It should be changed to say:
+
+```
+defaults.pcm.card 2
+```
+
 # Install Packages
 
 You will need to install the following using `apt-get`:
