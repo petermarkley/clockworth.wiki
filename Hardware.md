@@ -22,7 +22,7 @@ The motors being high-speed is actually detrimental to our design goals. This re
 
 The way to fix the clumsiness of the hands would be to gear it down, which unfortunately would spoil our 1:1 gear ratio and undermine the whole purpose of having a feedback signal. 😢 If anybody out there finds a 360° servo motor with a feedback signal that's manufactured for low-speed high-precision movement, maybe they could improve on my design.
 
-Until then, I think the clumsiness of the hands adds something to the charm and makes it more subtly apparent that it's a cool robot. After all, you can tell time from it with plenty of precision for an art project.
+Until then, I think the clumsiness of the hands adds something to the charm and makes it more subtly apparent that it's a cool robot. After all, you can still tell time from it with plenty of precision for an art project.
 
 # Tools Needed
 
@@ -51,6 +51,8 @@ Next, choose which motor you want to use as the hour hand and minute hand. The w
 
 # Housing
 
-This part is the least prescriptive, and most aesthetically significant. Find a working clock that suits your taste, with room inside for the robotic parts. The fully assembled functioning parts will need a depth of 60mm (2.36 inches), and a width/height of 20cm x 20cm (8"x8").
+This part is the least prescriptive, and most aesthetically significant. Find a working clock that suits your taste, with room inside for the robotic parts.
+
+The fully assembled functioning parts will need a depth of 60mm (2.36 inches), and a width/height of 20cm x 20cm (8"x8").
 
 That's very thick, I know. 😢 The mechanics of the servo motors are the most unyielding requirement.
