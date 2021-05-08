@@ -22,7 +22,11 @@
 
 First, you need to [install Raspberry Pi OS](https://www.raspberrypi.org/software/) on the Micro SD card. Then, hook everything up, including a temporary monitor/keyboard/mouse, and as the last step attach the power supply. This will turn on the Raspberry Pi.
 
-Follow the setup prompts in the graphical interface until they're finished. This should include `sudo apt-get update`, `sudo apt-get upgrade`, and finally a reboot.
+Follow the setup prompts in the graphical interface until they're finished. This should include a software update and a reboot.
+
+For headless operation, you should open Raspberry menu > Preferences > Raspberry Pi Configuration and change "Boot" to say "To CLI." Henceforth when you reboot with a monitor connected, you may be prompted to log in using a text interface. After logging in this way, you can always enter the graphical environment by typing `startx` and pressing Enter.
+
+In the "Interfaces" tab, consider also enabling SSH, for remote login in case maintenance is needed without a monitor.
 
 # Sound
 
