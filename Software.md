@@ -283,7 +283,7 @@ sudo systemctl start clockworth-face.service
 sudo systemctl start clockworth-tick.service
 ```
 
-The servo motors should now point to the correct time, and your clock should start ticking.
+The servo motors should now point to the correct time, and your clock should start ticking. (It may be sending the ticking sound through HDMI. This should change to the USB inferface once you go headless.)
 
 ### Chimes
 
