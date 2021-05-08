@@ -1,5 +1,23 @@
 **Note:** These instructions are for Raspberry Pi OS version Buster.
 
+# Contents
+
+* [Initial Setup](#initial-setup)
+* [Sound](#sound)
+* [Install Packages](#install-packages)
+* [Custom Installations](#custom-installations)
+  * [Golang](#golang)
+  * [Git-LFS](#git-lfs)
+  * [Sunwait](#sunwait)
+  * [Clockworth](#clockworth)
+    * [Download](#download)
+    * [Compile Servo Controller](#compile-servo-controller)
+    * [Test Chime Output](#test-chime-output)
+    * [System Services](#system-services)
+    * [Chimes](#chimes)
+    * [Checking Chime Logs](#checking-chime-logs)
+* [Read-Only Root](#read-only-root)
+
 # Initial Setup
 
 First, you need to [install Raspberry Pi OS](https://www.raspberrypi.org/software/) on the Micro SD card. Then, hook everything up, including a temporary monitor/keyboard/mouse, and as the last step attach the power supply. This will turn on the Raspberry Pi.
