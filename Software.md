@@ -315,14 +315,10 @@ crontab -e
 Enter the following line:
 
 ```
-* * * * * /usr/bin/php /home/pi/Music/clockworth/scripts/chime.php -f /home/pi/.clockworth.json -v -l  >>/home/pi/.clockworth.log 2>&1
+* * * * * /usr/bin/php /home/pi/Music/clockworth/scripts/chime.php -f /home/pi/.clockworth.json -v -l  >>/home/pi/.clockworth.log 2>&1 && /usr/bin/tail -n 1024 /home/pi/.clockworth.log > /home/pi/.clockworth.log~ && mv /home/pi/.clockworth.log~ /home/pi/.clockworth.log
 ```
 
-This will create a log file in your home directory. To prevent it from growing indefinitely, you can add another line, describing a job to truncate the log file:
-
-```
-* * * * * /usr/bin/sleep 50 ; /usr/bin/tail -n 1024 /home/pi/.clockworth.log > /home/pi/.clockworth.log~ && mv /home/pi/.clockworth.log~ /home/pi/.clockworth.log
-```
+This will create a log file in your home directory. To prevent it from growing indefinitely, the above command will enforce a maximum length by trimming from the beginning of the file.
 
 **Note:** Make sure that everything is in full paths, instead of relative. The cron job environment is different from the command line environment, so ambiguity can create problems.
 
