@@ -5,8 +5,9 @@ Clockworth is a robotics project, which means that it sits at the juncture of bo
 # Building Your Own Robotic Clock
 
 Follow these instructions in order:
-1. [[Hardware Assembly|Hardware]]
+1. [[Electronic Hardware]]
 2. [[Software Configuration|Software]]
+3. [[Mechanical Hardware]]
 
 # Enjoy!
 
