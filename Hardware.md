@@ -1,3 +1,10 @@
+# Contents
+
+* [Functioning Parts](#functioning-parts)
+* [Tools Needed](#tools-needed)
+* [Assembly](#assembly)
+* [Housing](#housing)
+
 # Functioning Parts
 
 For all brand-new parts, plan on a budget of at least $160.
