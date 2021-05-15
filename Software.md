@@ -14,6 +14,7 @@
     * [Compile Servo Controller](#compile-servo-controller)
     * [Test Chime Output](#test-chime-output)
     * [System Services](#system-services)
+    * [One-Time Calibration](#one-time-calibration)
     * [Chimes](#chimes)
     * [Checking Chime Logs](#checking-chime-logs)
 * [Read-Only Root](#read-only-root)
@@ -284,6 +285,52 @@ sudo systemctl start clockworth-tick.service
 ```
 
 The servo motors should now point to the correct time, and your clock should start ticking. (It may be sending the ticking sound through HDMI. This should change to the USB inferface once you go headless.)
+
+### One-Time Calibration
+
+There is some variation in the analogue signal range from one servo motor to the next. If your clock hands wobble back and forth near twelve, you may need to perform a one-time calibration. The clock is trying to reach a position that's out of range for the feedback signal, so it overshoots every time, doubles back, then overshoots again, etc., until enough time passes that the target position comes back in range.
+
+To fix this, simply edit the source code in `build/face.c`. Find these two declarations:
+
+```
+#define UPPER_LIMIT         98.0 //percentage of a turn
+#define LOWER_LIMIT          4.0 //percentage of a turn
+```
+
+You need to adjust these to make the expected signal range smaller. If the hands wobble before twelve, decrease the `UPPER_LIMIT` by a few percent. If the hands wobble after twelve, increase the `LOWER_LIMIT` by a few percent.
+
+Then recompile and restart the SystemD service:
+
+```
+make
+sudo systemctl restart clockworth-face.service
+```
+
+(Sometimes this service fails to uninitialize, and you have to either reboot or aggressively kill it ...)
+
+```
+systemctl status clockworth-face.service  #note process ID
+sudo kill -9 <pid>
+sudo rm /var/run/pigpio.pid
+
+sudo systemctl start clockworth-face.service
+```
+
+If the clock hands still wobble, go back and make the signal range more narrow. If they don't wobble, but now they skip over twelve entirely, the range may be too narrow.
+
+If you are performing the calibration at a time that doesn't trigger the issue, you can adjust the system clock manually:
+
+```
+sudo systemctl stop ntp
+sudo date -s "11:55"
+```
+
+When you're done, you can re-sync using NTP:
+
+```
+sudo ntpd -q -g
+sudo systemctl start ntp
+```
 
 ### Chimes
 
