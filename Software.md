@@ -182,7 +182,8 @@ cd ~/Music/
 git clone https://github.com/petermarkley/clockworth.git
 ```
 
-**Note:** Because Clockworth uses Git-LFS, downloading as a ZIP file [will *not* work](https://github.com/git-lfs/git-lfs/issues/1648#issuecomment-260395890). This will result in [pointer files](https://github.com/git-lfs/git-lfs/blob/master/docs/spec.md) instead of real ones.
+> [!Note]
+> Because Clockworth uses Git-LFS, downloading as a ZIP file [will *not* work](https://github.com/git-lfs/git-lfs/issues/1648#issuecomment-260395890). This will result in [pointer files](https://github.com/git-lfs/git-lfs/blob/master/docs/spec.md) instead of real ones.
 
 Enter new directory:
 
@@ -358,7 +359,8 @@ Enter the following line:
 
 This will create a log file in your home directory. To prevent it from growing indefinitely, the above command will enforce a maximum length by trimming from the beginning of the file.
 
-**Note:** Make sure that everything is in full paths, instead of relative. The cron job environment is different from the command line environment, so ambiguity can create problems.
+> [!Note]
+> Make sure that everything is in full paths, instead of relative. The cron job environment is different from the command line environment, so ambiguity can create problems.
 
 ### Checking Chime Logs
 
@@ -374,7 +376,8 @@ More verbose output can be achieved by leaving the `-v` flag but omitting the `-
 
 Once you're done with everything else, and you're 100% sure that it's working as expected (even after rebooting), I highly recommend that you follow [this guide](https://blockdev.io/mini-guide-read-only-raspberry-pi-without-nfs/) to make your Raspberry Pi boot in read-only mode. This will help prevent wear on the Micro SD card, or file system corruption from accidental outages. It can also protect against any accidental changes to the software configuration.
 
-**Note:** If you have a significantly different version of Raspbian or Raspberry Pi OS, _**proceed with caution!**_ You may need to find and use a more recent guide that's written for your version of the operating system!
+> [!Note]
+> If you have a significantly different version of Raspbian or Raspberry Pi OS, _**proceed with caution!**_ You may need to find and use a more recent guide that's written for your version of the operating system!
 
 If you do use the guide linked above, as an additional step (not shown in the guide) consider editing your `/etc/fstab` file and commenting out the line that tells it to mount `/boot`. Just add a pound sign `#` at the beginning of the line.
 
