@@ -336,22 +336,13 @@ sudo systemctl start ntp
 
 The chiming is a separate system, since there's no persistent process that needs to run all the time.
 
-First, while we're still in `/home/pi/Music/clockworth/system`, copy the configuration file to your home directory:
+Go to [https://petermarkley.com/clockworth-conf/](https://petermarkley.com/clockworth-conf/) and customize your Clockworth config. At the very least, you should set the location.
+
+Once you press "Export JSON" you can download a `clockworth.json` file. Put this in your home directory, and add a dot at the beginning to make it hidden:
 
 ```
-cp -p ./config.json ~/.clockworth.json
+mv clockworth.json ~/.clockworth.json
 ```
-
-If you want to make changes to the configuration file, you can do so now by editing `~/.clockworth.json`. There is an in-progress GUI for this [here](https://github.com/petermarkley/clockworth-conf), but for now you'll need to use a text editor.
-
-At the very least, you should edit this line of the config file with your own GPS coordinates, so that you don't hear sunrise and sunset chimes at inappropriate times of the day:
-
-```
-"location": "48.876667S 123.393333W",
-```
-
-Make sure to use the same coordinate format so it's compatible with Sunwait. From the output of `sunwait help`:
-> latitude/longitude coordinates: floating-point degrees, with [NESW] appended.
 
 Now basically, all we need is a cron job that runs every minute from a PHP file in the Clockworth `scripts/` directory. We will also point it to the config file you just made.
 
