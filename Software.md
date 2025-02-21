@@ -376,7 +376,7 @@ More verbose output can be achieved by leaving the `-v` flag but omitting the `-
 
 Once you're done with everything else, and you're 100% sure that it's working as expected (even after rebooting), I highly recommend that you follow [this guide](https://blockdev.io/mini-guide-read-only-raspberry-pi-without-nfs/) to make your Raspberry Pi boot in read-only mode. This will help prevent wear on the Micro SD card, or file system corruption from accidental outages. It can also protect against any accidental changes to the software configuration.
 
-> [!Note]
+> [!Caution]
 > If you have a significantly different version of Raspbian or Raspberry Pi OS, _**proceed with caution!**_ You may need to find and use a more recent guide that's written for your version of the operating system!
 
 If you do use the guide linked above, as an additional step (not shown in the guide) consider editing your `/etc/fstab` file and commenting out the line that tells it to mount `/boot`. Just add a pound sign `#` at the beginning of the line.
