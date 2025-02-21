@@ -22,7 +22,8 @@ For all brand-new parts, plan on a budget of at least $160.
 | PCB Wires with Individual Pin Header Sockets | 6 | *n/a* |
 | **Total**                               |     |   **$150** |
 
-**Warning:** The servo motors are the most specific, non-substitutable part. The code in Clockworth is designed to work with the model called "Feedback 360° High Speed Servo" (#900-00360) made by the brand Parallax. If you buy motors with a different spec sheet, you will need to edit the code in `build/face.c` to properly control the new motor.
+> [!Warning]
+> The servo motors are the most specific, non-substitutable part. The code in Clockworth is designed to work with the model called "Feedback 360° High Speed Servo" (#900-00360) made by the brand Parallax. If you buy motors with a different spec sheet, you will need to edit the code in `build/face.c` to properly control the new motor.
 
 The motors being high-speed is actually detrimental to our design goals. This results in the clock hands being a little clumsy in their movements and directional precision. However, these motors were chosen for the feedback signal they give. As long as we maintain a 1:1 net gear ratio between servo and clock hand, the feedback allows our software to know where the hand is pointing so that it can calibrate itself, and never require manual intervention.
 
