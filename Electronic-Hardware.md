@@ -22,6 +22,8 @@ For all brand-new parts, plan on a budget of at least $160.
 | PCB Wires with Individual Pin Header Sockets | 6 | *n/a* |
 | **Total**                               |     |   **$150** |
 
+![wiki-001](https://github.com/user-attachments/assets/a670880a-f733-4ece-9ec0-ecbfa706f86c)
+
 > [!Warning]
 > The servo motors are the most specific, non-substitutable part. The code in Clockworth is designed to work with the model called "Feedback 360° High Speed Servo" (#900-00360) made by the brand Parallax. If you buy motors with a different spec sheet, you will need to edit the code in `build/face.c` to properly control the new motor.
 
@@ -30,6 +32,8 @@ The motors being high-speed is actually detrimental to our design goals. This re
 The way to fix the clumsiness of the hands would be to gear it down, which unfortunately would spoil our 1:1 gear ratio and undermine the whole purpose of having a feedback signal. 😢 If anybody out there finds a 360° servo motor with a feedback signal that's manufactured for low-speed high-precision movement, maybe they could improve on my design.
 
 Until then, I think the clumsiness of the hands adds something to the charm and makes it more subtly apparent that it's a cool robot. After all, you can still tell time from it with plenty of precision for an art project.
+
+<img src="https://github.com/user-attachments/assets/dbbf8e55-de59-4885-a31e-e51ef75ebd24" width="500" alt="Feedback 360° High Speed Servo Motors"/>
 
 # Tools
 
