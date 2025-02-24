@@ -46,6 +46,8 @@ Until then, I think the clumsiness of the hands adds something to the charm and 
 
 # Assembly
 
+## Splice Cable Ends
+
 The wire-cutters and soldering iron are necessary because you need to do some cable-splicing on the feeds from the servo motors, to separate them. They are manufactured with the power/ground/control wires attached in a row, which doesn't work for our needs.
 
 Replace the ends of the conjoined wires with six individual pin header sockets.
@@ -54,6 +56,8 @@ Replace the ends of the conjoined wires with six individual pin header sockets.
 <img src="https://github.com/user-attachments/assets/1d53756c-4905-4de4-a978-8b85bfb94a55" alt="Soldering cables" width="420"/>
 
 <img src="https://github.com/user-attachments/assets/98a5cac0-6414-4f61-9b4f-769662616df1" alt="Servo motors with newly spliced, individual cable ends" width="780"/>
+
+## Connect to Header Pins
 
 Next, choose which motor you want to use as the hour hand and minute hand. The wires should attach to the [Raspberry Pi header pins](https://pinout.xyz/#) as follows:
 
@@ -68,7 +72,8 @@ Next, choose which motor you want to use as the hour hand and minute hand. The w
 | Minute     | Feedback       | Yellow |               16 | GPIO 23  |
 | Minute     | Control Signal | White  |               18 | GPIO 24  |
 
-(For any italicized row above, you can switch the hour and minute wires and it won't affect anything.)
+> [!Tip]
+> For any italicized row above, you can switch the hour and minute wires and it won't affect anything.
 
 | Outer view | Inner view |
 |---|---|
