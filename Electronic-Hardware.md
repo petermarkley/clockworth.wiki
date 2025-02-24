@@ -47,6 +47,11 @@ The wire-cutters and soldering iron are necessary because you need to do some ca
 
 Replace the ends of the conjoined wires with six individual pin header sockets.
 
+<img src="https://github.com/user-attachments/assets/9d3ae4e0-d83c-438e-93d4-781c7c6714ed" alt="Using wire-cutters to strip cable ends" width="360"/>
+<img src="https://github.com/user-attachments/assets/1d53756c-4905-4de4-a978-8b85bfb94a55" alt="Soldering cables" width="420"/>
+
+<img src="https://github.com/user-attachments/assets/98a5cac0-6414-4f61-9b4f-769662616df1" alt="Servo motors with newly spliced, individual cable ends" width="780"/>
+
 Next, choose which motor you want to use as the hour hand and minute hand. The wires should attach to the [Raspberry Pi header pins](https://pinout.xyz/#) as follows:
 
 | Clock Hand | Wire           | Color  | Physical Pin No. | Name     |
