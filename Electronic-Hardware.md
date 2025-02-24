@@ -8,6 +8,9 @@
 
 For all brand-new parts, plan on a budget of at least $160.
 
+> [!Note]
+> Prices reflect what I spent in May 2021, and will differ over time.
+
 | Item                                    | Qty | Approx. Price  |
 | --------------------------------------- |:---:| ------:|
 | Raspberry Pi 3 Model B+                 |  1  |    $40 |
