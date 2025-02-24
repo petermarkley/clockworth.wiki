@@ -54,7 +54,7 @@ Replace the ends of the conjoined wires with six individual pin header sockets.
 
 Next, choose which motor you want to use as the hour hand and minute hand. The wires should attach to the [Raspberry Pi header pins](https://pinout.xyz/#) as follows:
 
-| Clock Hand | Wire           | Color  | Physical Pin No. | Name     |
+| Clock Hand | Wire           | Color (at servo end)  | Physical Pin No. | Name     |
 | ---------- | -------------- | ------ | ----------------:| -------- |
 | _Hour_     | _Power_        | _Red_  |              _4_ | _5V Power_ |
 | _Hour_     | _Ground_       | _Black_ |             _9_ | _Ground_   |
@@ -66,3 +66,9 @@ Next, choose which motor you want to use as the hour hand and minute hand. The w
 | Minute     | Control Signal | White  |               18 | GPIO 24  |
 
 (For any italicized row above, you can switch the hour and minute wires and it won't affect anything.)
+
+| Outer view | Inner view |
+|---|---|
+| <img src="https://github.com/user-attachments/assets/d162f922-c7ab-43ae-9ce4-2269d9be9417" alt="Outer view of servo wires in pin header" width="300"/> | <img src="https://github.com/user-attachments/assets/3b0ddf7a-4d63-4104-abf4-9761d927af7c" alt="Inner view of servo wires in pin header" width="300"/> |
+
+![wiki-008](https://github.com/user-attachments/assets/8ab79cbd-6a09-4d6a-acb5-42f58c05efca)
